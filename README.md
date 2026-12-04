@@ -1,3 +1,3 @@
-# Cadenze
+# Juice
 
-The privacy policy and support pages for the Cadenze iPhone app, served with GitHub Pages.
+The privacy policy and support pages for the Juice iPhone app, served with GitHub Pages.
