@@ -1,3 +1,3 @@
-# Juice
+# Bravo
 
-The privacy policy and support pages for the Juice iPhone app, served with GitHub Pages.
+The privacy policy and support pages for the Bravo iPhone app, served with GitHub Pages.
